@@ -1,0 +1,75 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.top-navbar {
+  background-color: #f05a28;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 40px;
+  min-height: 50px;
+}
+.top-navbar .nav-contact {
+  display: flex;
+  align-items: center;
+}
+.top-navbar .nav-contact .phone-number {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+.top-navbar .nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+.top-navbar .nav-menu .nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+.top-navbar .nav-menu .nav-links a {
+  color: #fff;
+  text-decoration: none;
+}
+.top-navbar .nav-menu .lang-selector {
+  background-color: #fff;
+  padding: 4px 8px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+}
+.top-navbar .nav-menu .lang-selector img {
+  width: 24px;
+  display: block;
+}
+@media (max-width: 992px) {
+  .top-navbar {
+    padding: 12px 20px;
+  }
+  .top-navbar .nav-menu {
+    gap: 15px;
+  }
+  .top-navbar .nav-menu .nav-links {
+    gap: 12px;
+  }
+}
+@media (max-width: 600px) {
+  .top-navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+  }
+  .top-navbar .nav-menu {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .top-navbar .nav-menu .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+}/*# sourceMappingURL=style.css.map */
